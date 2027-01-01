@@ -36,3 +36,5 @@ Store the private key PEM in the encrypted vault using the JSON-RPC method `stor
 Notes:
 - The vault stores arbitrary provider→secret strings; SSH keys are treated the same as API keys.
 - Keys/passphrases are never logged and are only decrypted at call time.
+
+TRIBE v2 is optional. From the daemon directory, install it with `pip install -e ".[cognitive]"` when you need model-backed cognitive features. The base installation uses the existing heuristic fallbacks.
